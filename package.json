@@ -1,5 +1,5 @@
 {
-  "name": "node-typescript-no-transpiler-template",
+  "name": "hot-load-esm",
   "version": "1.0.0",
   "description": "",
   "main": "dist/index.js",
@@ -8,23 +8,30 @@
   "files": [
     "dist"
   ],
+  "bin": {
+    "hot-load-esm": "./dist/hot-load-esm.js"
+  },
   "scripts": {
     "test": "node --test",
     "build": "tsgo -p tsconfig.build.json"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ye-yu/node-typescript-no-transpiler-template.git"
+    "url": "git+https://github.com/ye-yu/hot-load-esm.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/ye-yu/node-typescript-no-transpiler-template/issues"
+    "url": "https://github.com/ye-yu/hot-load-esm/issues"
   },
-  "homepage": "https://github.com/ye-yu/node-typescript-no-transpiler-template#readme",
+  "homepage": "https://github.com/ye-yu/hot-load-esm#readme",
   "devDependencies": {
     "@types/node": "^22.19.19",
     "@typescript/native-preview": "^7.0.0-dev.20260511.1"
+  },
+  "dependencies": {
+    "hot-replacer": "^1.0.1",
+    "with-custom-loader": "^1.0.0"
   }
 }
