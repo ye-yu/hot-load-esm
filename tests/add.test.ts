@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { add } from '../src/add.ts';
+import { add } from '../src/loader.ts';
 
 describe('add function', () => {
     it('should return the sum of two numbers', () => {

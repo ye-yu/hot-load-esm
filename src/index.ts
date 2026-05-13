@@ -1,3 +1,1 @@
-import {add } from './add.ts';
-
-console.log(add(2, 3));
+export * from "./loader.ts"
